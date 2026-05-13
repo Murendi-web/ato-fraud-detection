@@ -1,0 +1,10 @@
+{
+  "user_id": "usr_alice123",
+  "session_id": "sess_normal456",
+  "ip_address": "203.0.113.42",
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",
+  "failed_attempts": 0,
+  "typing_speed_cps": 3.8,
+  "mouse_entropy": 0.72,
+  "time_to_submit_ms": 4200
+}

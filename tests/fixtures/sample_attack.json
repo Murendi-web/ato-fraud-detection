@@ -1,0 +1,10 @@
+{
+  "user_id": "usr_abc123",
+  "session_id": "sess_xyz789",
+  "ip_address": "185.220.101.34",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+  "failed_attempts": 7,
+  "typing_speed_cps": 15.2,
+  "mouse_entropy": 0.04,
+  "time_to_submit_ms": 450
+}
